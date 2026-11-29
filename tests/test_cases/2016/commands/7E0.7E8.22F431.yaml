@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_CLR_DIST: 1229
   response: 7E80562F43104CD
+- expected_values:
+    PASSAT_CLR_DIST: 2846
+  response: 7E80562F4310B1E

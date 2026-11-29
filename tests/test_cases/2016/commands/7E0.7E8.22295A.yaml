@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22295A
+test_cases:
+- expected_values:
+    PASSAT_ODO: 177431
+  response: 7E80662295A02B517
