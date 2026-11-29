@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.227050|fc=1,c=17
+test_cases:
+- expected_values:
+    PASSAT_SELECTED_GEAR: 13
+  response: 7E9046270500F

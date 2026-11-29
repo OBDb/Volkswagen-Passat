@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2229D4
+test_cases:
+- expected_values:
+    PASSAT_ENG_TRQ_REQ_1: 41.9
+  response: 7E8056229D401A3

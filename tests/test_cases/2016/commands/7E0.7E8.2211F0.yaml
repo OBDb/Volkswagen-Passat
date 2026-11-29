@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211F0
+test_cases:
+- expected_values:
+    PASSAT_BOOST_P_ACT: 5.23438
+  response: 7E8056211F0029E
+- expected_values:
+    PASSAT_BOOST_P_ACT: 5.28906
+  response: 7E8056211F002A5

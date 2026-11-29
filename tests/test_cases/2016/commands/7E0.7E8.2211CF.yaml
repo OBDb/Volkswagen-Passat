@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211CF
+test_cases:
+- expected_values:
+    PASSAT_BRAKE_BOOSTER_P: 97.69406
+  response: 7E8056211CF09C5
+- expected_values:
+    PASSAT_BRAKE_BOOSTER_P: 97.85031
+  response: 7E8056211CF09C9
+- expected_values:
+    PASSAT_BRAKE_BOOSTER_P: 98.12374
+  response: 7E8056211CF09D0
+- expected_values:
+    PASSAT_BRAKE_BOOSTER_P: 98.27999
+  response: 7E8056211CF09D4
