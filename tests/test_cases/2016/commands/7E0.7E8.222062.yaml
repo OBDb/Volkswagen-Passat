@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PASSAT_APP_POS2: 0.381
   response: 7E805622062017D
+- expected_values:
+    PASSAT_APP_POS2: 1.011
+  response: 7E80562206203F3
+- expected_values:
+    PASSAT_APP_POS2: 1.025
+  response: '7E8056220620401'

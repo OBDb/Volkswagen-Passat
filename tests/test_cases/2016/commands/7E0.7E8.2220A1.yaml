@@ -2,4 +2,13 @@ command_id: 7E0.7E8.2220A1
 test_cases:
 - expected_values:
     PASSAT_PQ35_CALCULATED_OIL_T: -40
-  response: 7E8056220A100B4
+  response: 7E8056220A10082
+- expected_values:
+    PASSAT_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A10104
+- expected_values:
+    PASSAT_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A101FE
+- expected_values:
+    PASSAT_PQ35_CALCULATED_OIL_T: -37
+  response: 7E8056220A10316

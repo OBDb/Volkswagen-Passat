@@ -1,14 +1,11 @@
 command_id: 7E0.7E8.2210F3|din=03
 test_cases:
 - expected_values:
-    PASSAT_PQ35_DPF_DIFF_P_2: 4270
-  response: 7E8056210F310AE
+    PASSAT_PQ35_DPF_DIFF_P_2: 0
+  response: 7E8056210F30000
 - expected_values:
-    PASSAT_PQ35_DPF_DIFF_P_2: 4285
-  response: 7E8056210F310BD
+    PASSAT_PQ35_DPF_DIFF_P_2: 4860
+  response: 7E8056210F312FC
 - expected_values:
-    PASSAT_PQ35_DPF_DIFF_P_2: 4300
-  response: 7E8056210F310CC
-- expected_values:
-    PASSAT_PQ35_DPF_DIFF_P_2: 4305
-  response: 7E8056210F310D1
+    PASSAT_PQ35_DPF_DIFF_P_2: 6155
+  response: 7E8056210F3180B

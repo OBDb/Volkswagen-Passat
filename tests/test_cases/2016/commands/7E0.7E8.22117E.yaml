@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_TURB_ACT_1_B1: 0.2
   response: 7E80562117E0014
+- expected_values:
+    PASSAT_PQ35_TURB_ACT_1_B1: 0.22
+  response: 7E80562117E0016
+- expected_values:
+    PASSAT_PQ35_TURB_ACT_1_B1: 0.25
+  response: 7E80562117E0019
+- expected_values:
+    PASSAT_PQ35_TURB_ACT_1_B1: 0.26
+  response: 7E80562117E001A

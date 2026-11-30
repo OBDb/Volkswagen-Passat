@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_ACCEL_PEDAL_POS_2: 15.29412
   response: 7E80462F44A27
+- expected_values:
+    PASSAT_ACCEL_PEDAL_POS_2: 43.13725
+  response: 7E80462F44A6E

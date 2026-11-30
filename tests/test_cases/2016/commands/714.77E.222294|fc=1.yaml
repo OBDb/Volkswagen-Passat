@@ -1,32 +1,8 @@
 command_id: 714.77E.222294|fc=1
 test_cases:
 - expected_values:
-    PASSAT_DTE: 571
-  response: 77E05622294023B
-- expected_values:
-    PASSAT_DTE: 572
-  response: 77E05622294023C
-- expected_values:
-    PASSAT_DTE: 573
-  response: 77E05622294023D
-- expected_values:
-    PASSAT_DTE: 576
-  response: '77E056222940240'
-- expected_values:
-    PASSAT_DTE: 577
-  response: '77E056222940241'
-- expected_values:
-    PASSAT_DTE: 578
-  response: '77E056222940242'
-- expected_values:
-    PASSAT_DTE: 579
-  response: '77E056222940243'
-- expected_values:
-    PASSAT_DTE: 580
-  response: '77E056222940244'
-- expected_values:
-    PASSAT_DTE: 582
-  response: '77E056222940246'
+    PASSAT_DTE: 543
+  response: 77E05622294021F
 - expected_values:
     PASSAT_DTE: 583
   response: '77E056222940247'

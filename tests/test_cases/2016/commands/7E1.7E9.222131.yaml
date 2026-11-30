@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PASSAT_TORQUE_CONVERTER_SLIP: 0
   response: '7E9056221310000'
+- expected_values:
+    PASSAT_TORQUE_CONVERTER_SLIP: -18
+  response: 7E905622131FFEE
+- expected_values:
+    PASSAT_TORQUE_CONVERTER_SLIP: -1
+  response: 7E905622131FFFF

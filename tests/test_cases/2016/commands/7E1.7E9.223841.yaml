@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     PASSAT_ODO_V1: 177431
   response: 7E907623841001B12E6
+- expected_values:
+    PASSAT_ODO_V1: 177434
+  response: 7E907623841001B1304
+- expected_values:
+    PASSAT_ODO_V1: 177459
+  response: 7E907623841001B13FE
+- expected_values:
+    PASSAT_ODO_V1: 177460
+  response: 7E907623841001B1408

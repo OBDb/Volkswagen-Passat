@@ -4,5 +4,11 @@ test_cases:
     PASSAT_APP_POS1: 0.752
   response: 7E80562206102F0
 - expected_values:
-    PASSAT_APP_POS1: 0.757
-  response: 7E80562206102F5
+    PASSAT_APP_POS1: 1.558
+  response: '7E8056220610616'
+- expected_values:
+    PASSAT_APP_POS1: 1.787
+  response: 7E80562206106FB
+- expected_values:
+    PASSAT_APP_POS1: 2.124
+  response: 7E805622061084C

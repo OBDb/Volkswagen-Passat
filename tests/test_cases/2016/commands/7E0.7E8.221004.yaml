@@ -1,17 +1,11 @@
 command_id: 7E0.7E8.221004
 test_cases:
 - expected_values:
-    PASSAT_AAT_7E0_7E0: 27.5
-  response: 7E8056210040DC0
+    PASSAT_AAT_7E0_7E0: 18
+  response: '7E8056210040900'
 - expected_values:
-    PASSAT_AAT_7E0_7E0: 27.52344
-  response: 7E8056210040DC3
-- expected_values:
-    PASSAT_AAT_7E0_7E0: 27.61719
-  response: 7E8056210040DCF
-- expected_values:
-    PASSAT_AAT_7E0_7E0: 27.85938
-  response: 7E8056210040DEE
+    PASSAT_AAT_7E0_7E0: 19.96875
+  response: 7E80562100409FC
 - expected_values:
     PASSAT_AAT_7E0_7E0: 28
   response: 7E8056210040E00

@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PASSAT_COOLANT_T_MODELED_VALUE: -273.1
   response: 7E8056213A00000
+- expected_values:
+    PASSAT_COOLANT_T_MODELED_VALUE: -222.8
+  response: 7E8056213A001F7
+- expected_values:
+    PASSAT_COOLANT_T_MODELED_VALUE: -221.1
+  response: 7E8056213A00208
