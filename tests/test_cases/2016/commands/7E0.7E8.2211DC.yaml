@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PASSAT_MAP_RAW: 0
   response: 7E8056211DC0000
+- expected_values:
+    PASSAT_MAP_RAW: 99.76562
+  response: 7E8056211DC04FD
+- expected_values:
+    PASSAT_MAP_RAW: 121.01562
+  response: 7E8056211DC060D

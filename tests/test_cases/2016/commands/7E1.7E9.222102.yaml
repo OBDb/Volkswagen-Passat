@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PASSAT_AT_INPUT_SPEED: 0
   response: '7E9056221020000'
+- expected_values:
+    PASSAT_AT_INPUT_SPEED: 510.25
+  response: 7E90562210207F9
+- expected_values:
+    PASSAT_AT_INPUT_SPEED: 512.75
+  response: '7E9056221020803'

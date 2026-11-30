@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PASSAT_RPM: 0
   response: 7E80562F40C0000
+- expected_values:
+    PASSAT_RPM: 1722
+  response: 7E80562F40C1AE8
+- expected_values:
+    PASSAT_RPM: 2256.75
+  response: 7E80562F40C2343

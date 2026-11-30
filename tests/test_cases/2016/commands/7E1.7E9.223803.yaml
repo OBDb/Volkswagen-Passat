@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     PASSAT_MQB_TCM_BRAKE_P: -133.01
   response: 7E9056238030BCC
+- expected_values:
+    PASSAT_MQB_TCM_BRAKE_P: -327.56
+  response: 7E9056238030C80
+- expected_values:
+    PASSAT_MQB_TCM_BRAKE_P: 36
+  response: 7E905623803100E
+- expected_values:
+    PASSAT_MQB_TCM_BRAKE_P: 307.4
+  response: '7E9056238031478'
+- expected_values:
+    PASSAT_MQB_TCM_BRAKE_P: -286.51
+  response: '7E9056238031590'
+- expected_values:
+    PASSAT_MQB_TCM_BRAKE_P: -194.31
+  response: 7E90562380319B4
+- expected_values:
+    PASSAT_MQB_TCM_BRAKE_P: -209.61
+  response: 7E9056238031FAE

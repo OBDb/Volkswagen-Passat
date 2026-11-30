@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PASSAT_AT_OUTPUT_SPEED: 0
   response: '7E9056221030000'
+- expected_values:
+    PASSAT_AT_OUTPUT_SPEED: 703.25
+  response: 7E9056221030AFD
+- expected_values:
+    PASSAT_AT_OUTPUT_SPEED: 844.75
+  response: 7E9056221030D33

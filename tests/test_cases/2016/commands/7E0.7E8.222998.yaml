@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_MANUAL_ENG_STARTS: 8780
   response: 7E805622998224C
+- expected_values:
+    PASSAT_MANUAL_ENG_STARTS: 8781
+  response: 7E805622998224D

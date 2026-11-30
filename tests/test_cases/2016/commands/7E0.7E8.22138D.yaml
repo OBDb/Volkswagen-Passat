@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22138D
 test_cases:
 - expected_values:
-    PASSAT_IGA_IGC_3: 0.72575
-  response: 7E80462138D61
+    PASSAT_IGA_IGC_3: -18.3865
+  response: 7E80462138D2E
+- expected_values:
+    PASSAT_IGA_IGC_3: 20.96225
+  response: 7E80462138D97

@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2213F3
 test_cases:
 - expected_values:
+    PASSAT_IGA_CYL_KNK_1: -7.875
+  response: 7E8046213F36B
+- expected_values:
     PASSAT_IGA_CYL_KNK_1: 0
   response: 7E8046213F380

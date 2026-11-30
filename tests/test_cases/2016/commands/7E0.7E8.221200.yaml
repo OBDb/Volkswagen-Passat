@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     PASSAT_EA888B_BOOST_P_CTRL_1: 11.24
   response: '7E8056212000489'
+- expected_values:
+    PASSAT_EA888B_BOOST_P_CTRL_1: 59.01
+  response: 7E80562120015F7
+- expected_values:
+    PASSAT_EA888B_BOOST_P_CTRL_1: 61.82
+  response: 7E805621200160C
+- expected_values:
+    PASSAT_EA888B_BOOST_P_CTRL_1: 106.78
+  response: 7E805621200262D

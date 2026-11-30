@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_N_32: 0
   response: 7E80462117D00
+- expected_values:
+    PASSAT_N_32: 2240
+  response: 7E80462117D46

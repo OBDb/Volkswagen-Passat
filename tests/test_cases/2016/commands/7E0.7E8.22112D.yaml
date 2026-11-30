@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_SPARK_EFF_DEV: 0
   response: 7E80562112D007E
+- expected_values:
+    PASSAT_SPARK_EFF_DEV: 0
+  response: 7E80562112D007F

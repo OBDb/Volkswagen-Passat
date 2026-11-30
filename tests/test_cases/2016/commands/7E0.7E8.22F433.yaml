@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.22F433
 test_cases:
 - expected_values:
+    PASSAT_BARO: 95
+  response: 7E80462F4335F
+- expected_values:
+    PASSAT_BARO: 96
+  response: 7E80462F43360
+- expected_values:
     PASSAT_BARO: 97
   response: 7E80462F43361

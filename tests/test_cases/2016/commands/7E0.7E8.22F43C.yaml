@@ -4,5 +4,11 @@ test_cases:
     PASSAT_EXH_GAS_T: 27
   response: 7E80562F43C029E
 - expected_values:
-    PASSAT_EXH_GAS_T: 27.7
-  response: 7E80562F43C02A5
+    PASSAT_EXH_GAS_T: 574.4
+  response: 7E80562F43C1800
+- expected_values:
+    PASSAT_EXH_GAS_T: 676.5
+  response: 7E80562F43C1BFD
+- expected_values:
+    PASSAT_EXH_GAS_T: 726.3
+  response: 7E80562F43C1DEF

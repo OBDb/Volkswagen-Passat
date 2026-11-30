@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_FUEL_CONS: 1.26
   response: 7E80562113F007E
+- expected_values:
+    PASSAT_FUEL_CONS: 1.27
+  response: 7E80562113F007F

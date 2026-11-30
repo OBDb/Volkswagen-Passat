@@ -1,5 +1,11 @@
 command_id: 7E1.7E9.227064
 test_cases:
 - expected_values:
-    PASSAT_MQB_TCM_ENG_TORQUE: 171
-  response: 7E90562706400AB
+    PASSAT_MQB_TCM_ENG_TORQUE: 0
+  response: '7E9056270640000'
+- expected_values:
+    PASSAT_MQB_TCM_ENG_TORQUE: 811
+  response: 7E905627064032B
+- expected_values:
+    PASSAT_MQB_TCM_ENG_TORQUE: 1021
+  response: 7E90562706403FD

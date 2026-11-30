@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_MQB_TCM_IGNITION_CYCLES: 7941
   response: 7E90562388C051F
+- expected_values:
+    PASSAT_MQB_TCM_IGNITION_CYCLES: 8197
+  response: 7E90562388C0520
