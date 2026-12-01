@@ -10,5 +10,5 @@ test_cases:
     PASSAT_PQ35_OIL_LVL: 39.936
   response: 7E8056211BC2700
 - expected_values:
-    PASSAT_PQ35_OIL_LVL: 71.828
-  response: 7E8056211BC4625
+    PASSAT_PQ35_OIL_LVL: 71.696
+  response: 7E8056211BC4604
