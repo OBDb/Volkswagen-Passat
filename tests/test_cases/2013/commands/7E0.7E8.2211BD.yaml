@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    PASSAT_OIL_LEVEL_WARN: 0
+    PASSAT_EOT_ECM: null
   response: 7E8056211BD0000
 - expected_values:
-    PASSAT_OIL_LEVEL_WARN: 3.7148
+    PASSAT_EOT_ECM: null
   response: 7E8056211BD2447
