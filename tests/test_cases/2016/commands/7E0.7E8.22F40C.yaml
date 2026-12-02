@@ -4,8 +4,8 @@ test_cases:
     PASSAT_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
-    PASSAT_RPM: 1599.25
-  response: 7E80562F40C18FD
+    PASSAT_RPM: 1279.25
+  response: 7E80562F40C13FD
 - expected_values:
-    PASSAT_RPM: 2248
-  response: 7E80562F40C2320
+    PASSAT_RPM: 2522.5
+  response: 7E80562F40C276A
