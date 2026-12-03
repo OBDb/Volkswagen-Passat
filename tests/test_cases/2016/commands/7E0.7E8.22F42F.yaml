@@ -4,5 +4,5 @@ test_cases:
     PASSAT_FLI_INPUT: 0
   response: 7E80462F42F00
 - expected_values:
-    PASSAT_FLI_INPUT: 55.68627
-  response: 7E80462F42F8E
+    PASSAT_FLI_INPUT: 92.54902
+  response: 7E80462F42FEC
