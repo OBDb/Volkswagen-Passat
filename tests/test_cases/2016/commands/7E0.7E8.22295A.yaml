@@ -4,5 +4,8 @@ test_cases:
     PASSAT_ODO: 177431
   response: 7E80662295A02B517
 - expected_values:
-    PASSAT_ODO: 177648
-  response: 7E80662295A02B5F0
+    PASSAT_ODO: 177663
+  response: 7E80662295A02B5FF
+- expected_values:
+    PASSAT_ODO: 177664
+  response: 7E80662295A02B600
