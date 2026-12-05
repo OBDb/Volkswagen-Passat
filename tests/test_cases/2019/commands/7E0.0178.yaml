@@ -133,6 +133,18 @@ test_cases:
     7E8100B41780F090B0A
     7E821150CFD0FF55555
 - expected_values:
+    EGT11: 198.5
+    EGT11_SUP: 1
+    EGT12: 214.8
+    EGT12_SUP: 1
+    EGT13: 370.4
+    EGT13_SUP: 1
+    EGT14: 255.6
+    EGT14_SUP: 1
+  response: |-
+    7E8100B41780F095109
+    7E821F410080B8C5555
+- expected_values:
     EGT11: 199.5
     EGT11_SUP: 1
     EGT12: 237.5
@@ -156,18 +168,6 @@ test_cases:
   response: |-
     7E8100B41780F0A370D
     7E821A20FF50BF15555
-- expected_values:
-    EGT11: 256.1
-    EGT11_SUP: 1
-    EGT12: 252.4
-    EGT12_SUP: 1
-    EGT13: 370.8
-    EGT13_SUP: 1
-    EGT14: 334.8
-    EGT14_SUP: 1
-  response: |-
-    7E8100B41780F0B910B
-    7E8216C100C0EA45555
 - expected_values:
     EGT11: 267.1
     EGT11_SUP: 1
