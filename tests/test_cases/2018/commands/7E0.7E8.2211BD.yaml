@@ -7,8 +7,8 @@ test_cases:
     PASSAT_EOT_ECM: 34.1
   response: 7E8056211BD0C00
 - expected_values:
-    PASSAT_EOT_ECM: 85.2
-  response: 7E8056211BD0DFF
+    PASSAT_EOT_ECM: 59.6
+  response: 7E8056211BD0CFF
 - expected_values:
     PASSAT_EOT_ECM: 85.3
   response: 7E8056211BD0E00
