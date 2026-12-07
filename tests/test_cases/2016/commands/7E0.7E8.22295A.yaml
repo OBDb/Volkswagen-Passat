@@ -10,5 +10,5 @@ test_cases:
     PASSAT_ODO: 177664
   response: 7E80662295A02B600
 - expected_values:
-    PASSAT_ODO: 178432
-  response: 7E80662295A02B900
+    PASSAT_ODO: 178688
+  response: 7E80662295A02BA00

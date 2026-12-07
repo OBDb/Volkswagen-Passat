@@ -10,5 +10,5 @@ test_cases:
     PASSAT_DTE: 256
   response: '77E056222940100'
 - expected_values:
-    PASSAT_DTE: 813
-  response: 77E05622294032D
+    PASSAT_DTE: 1029
+  response: '77E056222940405'
