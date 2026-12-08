@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    PASSAT_EOT_ECM: 12.2
-  response: 7E8056211BD0B25
+    PASSAT_EOT_ECM: 10.9
+  response: 7E8056211BD0B18
 - expected_values:
     PASSAT_EOT_ECM: 34.1
   response: 7E8056211BD0C00
