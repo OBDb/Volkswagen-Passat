@@ -10,5 +10,5 @@ test_cases:
     PASSAT_ODO_DASH: 147200
   response: 77E06622203023F00
 - expected_values:
-    PASSAT_ODO_DASH: 151808
-  response: '77E06622203025100'
+    PASSAT_ODO_DASH: 152064
+  response: '77E06622203025200'
