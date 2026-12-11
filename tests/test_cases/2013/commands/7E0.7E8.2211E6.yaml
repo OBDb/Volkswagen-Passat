@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2211E6
+test_cases:
+- expected_values:
+    PASSAT_MQB_DPF_EXH_VOL: 36.5
+  response: 7E8056211E6016D
+- expected_values:
+    PASSAT_MQB_DPF_EXH_VOL: 37
+  response: 7E8056211E60172
+- expected_values:
+    PASSAT_MQB_DPF_EXH_VOL: 37.8
+  response: 7E8056211E6017A
+- expected_values:
+    PASSAT_MQB_DPF_EXH_VOL: 38.3
+  response: 7E8056211E6017F
+- expected_values:
+    PASSAT_MQB_DPF_EXH_VOL: 40.1
+  response: 7E8056211E60191
+- expected_values:
+    PASSAT_MQB_DPF_EXH_VOL: 40.8
+  response: 7E8056211E60198
+- expected_values:
+    PASSAT_MQB_DPF_EXH_VOL: 110.4
+  response: 7E8056211E60450

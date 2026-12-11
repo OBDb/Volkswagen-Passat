@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211BF
+test_cases:
+- expected_values:
+    PASSAT_PQ35_FUEL_P_REG: 15.1
+  response: 7E8056211BF05E6
+- expected_values:
+    PASSAT_PQ35_FUEL_P_REG: 15.28
+  response: 7E8056211BF05F8
+- expected_values:
+    PASSAT_PQ35_FUEL_P_REG: 15.29
+  response: 7E8056211BF05F9
+- expected_values:
+    PASSAT_PQ35_FUEL_P_REG: 15.31
+  response: 7E8056211BF05FB
+- expected_values:
+    PASSAT_PQ35_FUEL_P_REG: 21.82
+  response: 7E8056211BF0886

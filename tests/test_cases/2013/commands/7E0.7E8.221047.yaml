@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221047
+test_cases:
+- expected_values:
+    PASSAT_PQ35_ENG_TRQ: 60
+  response: '7E8056210470258'
+- expected_values:
+    PASSAT_PQ35_ENG_TRQ: 60.3
+  response: 7E805621047025B
+- expected_values:
+    PASSAT_PQ35_ENG_TRQ: 62.5
+  response: '7E8056210470271'
+- expected_values:
+    PASSAT_PQ35_ENG_TRQ: 67.5
+  response: 7E80562104702A3
+- expected_values:
+    PASSAT_PQ35_ENG_TRQ: 74.6
+  response: 7E80562104702EA

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210FB
+test_cases:
+- expected_values:
+    PASSAT_PQ35_EXH_GAS_T_1: 20
+  response: 7E8056210FB0B73
+- expected_values:
+    PASSAT_PQ35_EXH_GAS_T_1: 134.8
+  response: 7E8056210FB0FEF

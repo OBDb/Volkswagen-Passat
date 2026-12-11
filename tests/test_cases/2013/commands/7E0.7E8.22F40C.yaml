@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    PASSAT_RPM: 852
+  response: 7E80562F40C0D50
+- expected_values:
+    PASSAT_RPM: 863.5
+  response: 7E80562F40C0D7E
+- expected_values:
+    PASSAT_RPM: 869
+  response: 7E80562F40C0D94
+- expected_values:
+    PASSAT_RPM: 870
+  response: 7E80562F40C0D98
+- expected_values:
+    PASSAT_RPM: 883.5
+  response: 7E80562F40C0DCE

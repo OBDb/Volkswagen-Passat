@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221105
+test_cases:
+- expected_values:
+    PASSAT_PQ35_INJ_DEV_CYL_2: 0.39
+  response: '7E8056211050027'
+- expected_values:
+    PASSAT_PQ35_INJ_DEV_CYL_2: 0.75
+  response: 7E805621105004B
+- expected_values:
+    PASSAT_PQ35_INJ_DEV_CYL_2: 0.83
+  response: '7E8056211050053'
+- expected_values:
+    PASSAT_PQ35_INJ_DEV_CYL_2: 1.09
+  response: 7E805621105006D

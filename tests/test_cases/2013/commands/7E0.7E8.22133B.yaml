@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22133B
+test_cases:
+- expected_values:
+    PASSAT_PQ35_CAMS_SPD: 516.9
+  response: 7E80562133B06BB
+- expected_values:
+    PASSAT_PQ35_CAMS_SPD: 520.2
+  response: 7E80562133B06C6
+- expected_values:
+    PASSAT_PQ35_CAMS_SPD: 525
+  response: 7E80562133B06D6
+- expected_values:
+    PASSAT_PQ35_CAMS_SPD: 530.1
+  response: 7E80562133B06E7
+- expected_values:
+    PASSAT_PQ35_CAMS_SPD: 704.7
+  response: 7E80562133B092D

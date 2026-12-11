@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221007|f=2023-;-2015
+test_cases:
+- expected_values:
+    PASSAT_PQ35_CAMS_START: 1101
+  response: '7E8056210071581'
+- expected_values:
+    PASSAT_PQ35_CAMS_START: 1101.2
+  response: '7E8056210071582'
+- expected_values:
+    PASSAT_PQ35_CAMS_START: 1102
+  response: '7E8056210071586'

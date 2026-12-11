@@ -1,0 +1,14 @@
+command_id: 746.7B0.222613|fc=1
+test_cases:
+- expected_values:
+    PASSAT_CABIN_T: 13.3
+  response: 7B0056226130085
+- expected_values:
+    PASSAT_CABIN_T: 14.1
+  response: 7B005622613008D
+- expected_values:
+    PASSAT_CABIN_T: 16.2
+  response: 7B00562261300A2
+- expected_values:
+    PASSAT_CABIN_T: 16.5
+  response: 7B00562261300A5
