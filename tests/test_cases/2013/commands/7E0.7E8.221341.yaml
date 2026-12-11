@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221341
+test_cases:
+- expected_values:
+    PASSAT_PQ35_CAMS_END: 2274
+  response: 7E8056213412C6A
+- expected_values:
+    PASSAT_PQ35_CAMS_END: 2274.2
+  response: 7E8056213412C6B
+- expected_values:
+    PASSAT_PQ35_CAMS_END: 2275
+  response: 7E8056213412C6F

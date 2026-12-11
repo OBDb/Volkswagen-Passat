@@ -7,5 +7,8 @@ test_cases:
     PASSAT_WARM_UPS: 6
   response: 7E80462F43006
 - expected_values:
+    PASSAT_WARM_UPS: 23
+  response: 7E80462F43017
+- expected_values:
     PASSAT_WARM_UPS: 42
   response: 7E80462F4302A

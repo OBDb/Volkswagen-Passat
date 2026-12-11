@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22115A
+test_cases:
+- expected_values:
+    PASSAT_PQ35_DPF_FUEL_CON_REGEN: 2.38
+  response: 7E80562115A00EE
+- expected_values:
+    PASSAT_PQ35_DPF_FUEL_CON_REGEN: 2.41
+  response: 7E80562115A00F1
+- expected_values:
+    PASSAT_PQ35_DPF_FUEL_CON_REGEN: 2.42
+  response: 7E80562115A00F2
+- expected_values:
+    PASSAT_PQ35_DPF_FUEL_CON_REGEN: 2.43
+  response: 7E80562115A00F3
+- expected_values:
+    PASSAT_PQ35_DPF_FUEL_CON_REGEN: 2.45
+  response: 7E80562115A00F5

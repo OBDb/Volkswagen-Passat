@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211FF
+test_cases:
+- expected_values:
+    PASSAT_EA888B_BOOST_P_CTRL_0: 154.55
+  response: 7E8076211FF37080204
+- expected_values:
+    PASSAT_EA888B_BOOST_P_CTRL_0: 154.55
+  response: 7E8076211FF370C0204

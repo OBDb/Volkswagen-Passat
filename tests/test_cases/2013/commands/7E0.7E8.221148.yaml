@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221148
+test_cases:
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C3: 2210
+  response: 7E80562114808A2
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C3: 2570
+  response: 7E8056211480A0A
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C3: 2572
+  response: 7E8056211480A0C
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C3: 2584
+  response: 7E8056211480A18
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C3: 2632
+  response: 7E8056211480A48

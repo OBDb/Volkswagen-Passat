@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2210C2
+test_cases:
+- expected_values:
+    PASSAT_PQ35_EGR_DUTY: 54.05
+  response: 7E8056210C2151D
+- expected_values:
+    PASSAT_PQ35_EGR_DUTY: 56.03
+  response: 7E8056210C215E3
+- expected_values:
+    PASSAT_PQ35_EGR_DUTY: 56.92
+  response: 7E8056210C2163C
+- expected_values:
+    PASSAT_PQ35_EGR_DUTY: 57.8
+  response: 7E8056210C21694
+- expected_values:
+    PASSAT_PQ35_EGR_DUTY: 59.78
+  response: 7E8056210C2175A

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221057
+test_cases:
+- expected_values:
+    PASSAT_PQ35_CHG_P: 0.975
+  response: 7E80562105703CF
+- expected_values:
+    PASSAT_PQ35_CHG_P: 0.976
+  response: 7E80562105703D0
+- expected_values:
+    PASSAT_PQ35_CHG_P: 0.978
+  response: 7E80562105703D2
+- expected_values:
+    PASSAT_PQ35_CHG_P: 1.083
+  response: 7E805621057043B

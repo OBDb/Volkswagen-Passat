@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221146
+test_cases:
+- expected_values:
+    PASSAT_MISFIRES_TOTAL: 65516
+  response: 7E805621146FFEC
+- expected_values:
+    PASSAT_MISFIRES_TOTAL: 65517
+  response: 7E805621146FFED
+- expected_values:
+    PASSAT_MISFIRES_TOTAL: 65518
+  response: 7E805621146FFEE

@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22114F
+test_cases:
+- expected_values:
+    PASSAT_MISFIRES_C1: 871
+  response: 7E80562114F0367
+- expected_values:
+    PASSAT_MISFIRES_C1: 872
+  response: 7E80562114F0368
+- expected_values:
+    PASSAT_MISFIRES_C1: 877
+  response: 7E80562114F036D
+- expected_values:
+    PASSAT_MISFIRES_C1: 879
+  response: 7E80562114F036F
+- expected_values:
+    PASSAT_MISFIRES_C1: 881
+  response: 7E80562114F0371
+- expected_values:
+    PASSAT_MISFIRES_C1: 883
+  response: 7E80562114F0373
+- expected_values:
+    PASSAT_MISFIRES_C1: 889
+  response: 7E80562114F0379

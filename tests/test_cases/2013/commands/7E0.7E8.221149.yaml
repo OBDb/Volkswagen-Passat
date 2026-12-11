@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221149
+test_cases:
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C4: 1044
+  response: '7E8056211490414'
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C4: 1045
+  response: '7E8056211490415'
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C4: 1046
+  response: '7E8056211490416'
+- expected_values:
+    PASSAT_MISFIRES_1000REV_C4: 1074
+  response: '7E8056211490432'

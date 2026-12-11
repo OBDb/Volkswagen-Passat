@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221139
+test_cases:
+- expected_values:
+    PASSAT_MEAN_INJ_QUANTITY: 8.74
+  response: 7E805621139036A
+- expected_values:
+    PASSAT_MEAN_INJ_QUANTITY: 9.08
+  response: 7E805621139038C
+- expected_values:
+    PASSAT_MEAN_INJ_QUANTITY: 9.15
+  response: '7E8056211390393'
+- expected_values:
+    PASSAT_MEAN_INJ_QUANTITY: 9.24
+  response: 7E805621139039C
+- expected_values:
+    PASSAT_MEAN_INJ_QUANTITY: 9.88
+  response: 7E80562113903DC
+- expected_values:
+    PASSAT_MEAN_INJ_QUANTITY: 11.29
+  response: '7E8056211390469'

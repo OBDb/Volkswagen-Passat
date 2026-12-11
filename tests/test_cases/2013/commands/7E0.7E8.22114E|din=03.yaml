@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22114E|din=03
+test_cases:
+- expected_values:
+    PASSAT_PQ35_SOOT_MASS_MEAS: -1.51
+  response: 7E80562114EFF69

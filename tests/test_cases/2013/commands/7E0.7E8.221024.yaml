@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221024
+test_cases:
+- expected_values:
+    PASSAT_MQB_AIR_MASS_1: 34.5
+  response: '7E8056210240159'
+- expected_values:
+    PASSAT_MQB_AIR_MASS_1: 35
+  response: 7E805621024015E
+- expected_values:
+    PASSAT_MQB_AIR_MASS_1: 36.4
+  response: 7E805621024016C
+- expected_values:
+    PASSAT_MQB_AIR_MASS_1: 40
+  response: '7E8056210240190'
+- expected_values:
+    PASSAT_MQB_AIR_MASS_1: 96.3
+  response: 7E80562102403C3

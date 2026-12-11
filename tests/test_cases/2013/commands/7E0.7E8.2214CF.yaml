@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2214CF
+test_cases:
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_DURATION: 0.5676
+  response: 7E8056214CF058B
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_DURATION: 0.5836
+  response: 7E8056214CF05B3
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_DURATION: 0.6404
+  response: 7E8056214CF0641
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_DURATION: 0.6944
+  response: 7E8056214CF06C8

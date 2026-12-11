@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22115E|din=03
+test_cases:
+- expected_values:
+    PASSAT_PQ35_TIME_LAST_REGEN: 5.3205298011483264e-07
+  response: 7E80762115E000014EC
+- expected_values:
+    PASSAT_PQ35_TIME_LAST_REGEN: 5.5082781455129709e-07
+  response: 7E80762115E000015A9

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2214C7
+test_cases:
+- expected_values:
+    PASSAT_PQ35_PRE_INJ_1_START: 4.1
+  response: 7E8056214C700CD
+- expected_values:
+    PASSAT_PQ35_PRE_INJ_1_START: 4.36
+  response: 7E8056214C700DA
+- expected_values:
+    PASSAT_PQ35_PRE_INJ_1_START: 4.42
+  response: 7E8056214C700DD
+- expected_values:
+    PASSAT_PQ35_PRE_INJ_1_START: 4.48
+  response: 7E8056214C700E0
+- expected_values:
+    PASSAT_PQ35_PRE_INJ_1_START: 4.82
+  response: 7E8056214C700F1

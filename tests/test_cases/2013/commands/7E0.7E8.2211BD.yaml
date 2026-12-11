@@ -5,4 +5,19 @@ test_cases:
   response: 7E8056211BD0000
 - expected_values:
     PASSAT_EOT_ECM: null
+  response: 7E8056211BD1550
+- expected_values:
+    PASSAT_EOT_ECM: null
+  response: 7E8056211BD1551
+- expected_values:
+    PASSAT_EOT_ECM: null
+  response: 7E8056211BD1553
+- expected_values:
+    PASSAT_EOT_ECM: null
+  response: 7E8056211BD1554
+- expected_values:
+    PASSAT_EOT_ECM: null
+  response: 7E8056211BD1557
+- expected_values:
+    PASSAT_EOT_ECM: null
   response: 7E8056211BD2447

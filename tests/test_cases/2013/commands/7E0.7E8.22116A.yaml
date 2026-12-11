@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22116A
+test_cases:
+- expected_values:
+    PASSAT_PQ35_FUEL_P_HIGH_CMD: 327700
+  response: 7E80562116A0CCD
+- expected_values:
+    PASSAT_PQ35_FUEL_P_HIGH_CMD: 328200
+  response: 7E80562116A0CD2
+- expected_values:
+    PASSAT_PQ35_FUEL_P_HIGH_CMD: 328500
+  response: 7E80562116A0CD5
+- expected_values:
+    PASSAT_PQ35_FUEL_P_HIGH_CMD: 329700
+  response: 7E80562116A0CE1
+- expected_values:
+    PASSAT_PQ35_FUEL_P_HIGH_CMD: 1278100
+  response: 7E80562116A31ED

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211BC
+test_cases:
+- expected_values:
+    PASSAT_PQ35_OIL_LVL: 49
+  response: 7E8056211BC2FDA
+- expected_values:
+    PASSAT_PQ35_OIL_LVL: 50.136
+  response: 7E8056211BC30F6
+- expected_values:
+    PASSAT_PQ35_OIL_LVL: 51.2
+  response: 7E8056211BC3200
+- expected_values:
+    PASSAT_PQ35_OIL_LVL: 51.736
+  response: 7E8056211BC3286
+- expected_values:
+    PASSAT_PQ35_OIL_LVL: 52.736
+  response: 7E8056211BC3380

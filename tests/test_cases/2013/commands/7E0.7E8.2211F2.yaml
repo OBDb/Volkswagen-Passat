@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211F2
+test_cases:
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_START: 0.16
+  response: 7E8056211F20008
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_START: 0.5
+  response: 7E8056211F20019
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_START: -0.76
+  response: 7E8056211F2FFDA
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_START: -0.6
+  response: 7E8056211F2FFE2
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_START: -0.44
+  response: 7E8056211F2FFEA
+- expected_values:
+    PASSAT_PQ35_MAIN_INJ_START: -0.34
+  response: 7E8056211F2FFEF

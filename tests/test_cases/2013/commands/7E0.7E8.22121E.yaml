@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22121E
+test_cases:
+- expected_values:
+    PASSAT_SPEC_VALUE_RAIL_P: 270900
+  response: 7E80562121E0A95
+- expected_values:
+    PASSAT_SPEC_VALUE_RAIL_P: 274400
+  response: 7E80562121E0AB8
+- expected_values:
+    PASSAT_SPEC_VALUE_RAIL_P: 274700
+  response: 7E80562121E0ABB
+- expected_values:
+    PASSAT_SPEC_VALUE_RAIL_P: 275400
+  response: 7E80562121E0AC2
+- expected_values:
+    PASSAT_SPEC_VALUE_RAIL_P: 335100
+  response: 7E80562121E0D17

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2212FC|f=2023-;-2015
+test_cases:
+- expected_values:
+    PASSAT_PQ35_THROT_VALVE_ADAPT: 81.91
+  response: 7E8056212FC1FFF
