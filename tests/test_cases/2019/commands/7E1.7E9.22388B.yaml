@@ -4,6 +4,9 @@ test_cases:
     PASSAT_MQB_TCM_DRIVE_CYCLES_COUNTER: 4608
   response: 7E90562388B0012
 - expected_values:
+    PASSAT_MQB_TCM_DRIVE_CYCLES_COUNTER: 4900
+  response: 7E90562388B2413
+- expected_values:
     PASSAT_MQB_TCM_DRIVE_CYCLES_COUNTER: 4068
   response: 7E90562388BE40F
 - expected_values:
