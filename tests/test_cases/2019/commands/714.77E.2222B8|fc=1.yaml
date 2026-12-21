@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     PASSAT_ODO_MILEAGE_HR: 149245.319
   response: 77E076222B808E54D87
+- expected_values:
+    PASSAT_ODO_MILEAGE_HR: 152968.401
+  response: 77E076222B8091E1CD1

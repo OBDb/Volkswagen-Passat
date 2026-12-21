@@ -13,6 +13,9 @@ test_cases:
     PASSAT_ANALYSIS_CLU_2_T_0: 595.14
   response: 7E90762107A3D749B1C
 - expected_values:
+    PASSAT_ANALYSIS_CLU_2_T_0: 897.92
+  response: 7E90762107A60AFA41D
+- expected_values:
     PASSAT_ANALYSIS_CLU_2_T_0: 1293.8
   response: 7E90762107AB2FC9F1C
 - expected_values:
