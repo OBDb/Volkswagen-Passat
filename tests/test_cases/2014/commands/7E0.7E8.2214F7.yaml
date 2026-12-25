@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_EXHAUST_GAS_T_SENSOR_2: 124.6
   response: 7E8056214F70F89
+- expected_values:
+    PASSAT_PQ35_EXHAUST_GAS_T_SENSOR_2: 129
+  response: 7E8056214F70FB5

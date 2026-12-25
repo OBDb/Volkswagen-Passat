@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2211CD
 test_cases:
 - expected_values:
+    PASSAT_TCO_1_SYS: 25.8125
+  response: 7E8056211CD19D0
+- expected_values:
     PASSAT_TCO_1_SYS: 25.85156
   response: 7E8056211CD19DA

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ECT: 49
   response: '7E803410559'
+- expected_values:
+    ECT: 58
+  response: '7E803410562'

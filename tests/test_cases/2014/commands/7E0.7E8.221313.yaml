@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_MQB_EGR_VALVE_2_B1_FLOW: 0
   response: '7E8056213130000'
+- expected_values:
+    PASSAT_MQB_EGR_VALVE_2_B1_FLOW: 11
+  response: 7E805621313006E

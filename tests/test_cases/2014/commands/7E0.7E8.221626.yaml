@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_RADIATOR_OUTPUT_COOLANT_T_ACTUAL: 15.4
   response: 7E8056216260B45
+- expected_values:
+    PASSAT_PQ35_RADIATOR_OUTPUT_COOLANT_T_ACTUAL: 19.8
+  response: 7E8056216260B71

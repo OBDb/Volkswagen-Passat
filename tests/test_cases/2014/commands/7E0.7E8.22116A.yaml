@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22116A
 test_cases:
 - expected_values:
+    PASSAT_PQ35_FUEL_P_HIGH_CMD: 337200
+  response: 7E80562116A0D2C
+- expected_values:
     PASSAT_PQ35_FUEL_P_HIGH_CMD: 339500
   response: 7E80562116A0D43

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_CAMS_SPD: 497.4
   response: 7E80562133B067A
+- expected_values:
+    PASSAT_PQ35_CAMS_SPD: 499.2
+  response: 7E80562133B0680

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_CLIMATE_T_AFTER_EVAP: 7.659
   response: 7B00462261217
+- expected_values:
+    PASSAT_CLIMATE_T_AFTER_EVAP: 8.658
+  response: 7B0046226121A

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_EGR_DUTY: 23.1
   response: 7E8056210C20906
+- expected_values:
+    PASSAT_PQ35_EGR_DUTY: 47.49
+  response: 7E8056210C2128D

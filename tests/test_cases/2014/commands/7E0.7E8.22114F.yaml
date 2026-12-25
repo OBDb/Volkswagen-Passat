@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_MISFIRES_C1: 2172
   response: 7E80562114F087C
+- expected_values:
+    PASSAT_MISFIRES_C1: 2175
+  response: 7E80562114F087F
