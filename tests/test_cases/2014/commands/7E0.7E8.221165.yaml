@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221165
+test_cases:
+- expected_values:
+    PASSAT_HVBAT_T_LOAD: 654.02
+  response: 7E805621165FF7A

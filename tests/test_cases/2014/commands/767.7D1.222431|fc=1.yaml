@@ -1,0 +1,6 @@
+command_id: 767.7D1.222431|fc=1
+test_cases:
+- expected_values:
+    PASSAT_GPS_SATS_TRACKED: 255
+    PASSAT_GPS_SATS_VISIBLE: 0
+  response: 7D10662243100FFFF

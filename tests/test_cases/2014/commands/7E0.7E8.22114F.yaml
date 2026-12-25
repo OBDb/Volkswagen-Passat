@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22114F
+test_cases:
+- expected_values:
+    PASSAT_MISFIRES_C1: 2172
+  response: 7E80562114F087C
