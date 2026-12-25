@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221156|din=03
+test_cases:
+- expected_values:
+    PASSAT_PQ35_DIST_LAST_REGEN: 348.526
+  response: 7E8076211560005516E

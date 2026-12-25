@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    PASSAT_EXH_GAS_T: 120.9
+  response: 7E80562F43C0649

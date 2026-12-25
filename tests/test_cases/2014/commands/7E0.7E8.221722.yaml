@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221722
+test_cases:
+- expected_values:
+    PASSAT_EARLY_IGN_CNT_CYL_1: 7020
+  response: 7E8056217221B6C

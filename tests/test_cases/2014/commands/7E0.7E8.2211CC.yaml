@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211CC
+test_cases:
+- expected_values:
+    PASSAT_BOOST_REGULATOR_FEEDBACK: 67.99
+  response: 7E8056211CC1A8F

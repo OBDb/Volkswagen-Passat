@@ -1,0 +1,5 @@
+command_id: 746.7B0.222612|fc=1
+test_cases:
+- expected_values:
+    PASSAT_CLIMATE_T_AFTER_EVAP: 7.659
+  response: 7B00462261217
