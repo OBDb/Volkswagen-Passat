@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_HVBAT_T_LOAD: 654.02
   response: 7E805621165FF7A
+- expected_values:
+    PASSAT_HVBAT_T_LOAD: 654.22
+  response: 7E805621165FF8E

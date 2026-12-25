@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2214CF
 test_cases:
 - expected_values:
+    PASSAT_PQ35_MAIN_INJ_DURATION: 0.5736
+  response: 7E8056214CF059A
+- expected_values:
     PASSAT_PQ35_MAIN_INJ_DURATION: 0.584
   response: 7E8056214CF05B4

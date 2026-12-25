@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_CHG_P: 1.019
   response: 7E80562105703FB
+- expected_values:
+    PASSAT_PQ35_CHG_P: 1.024
+  response: '7E8056210570400'

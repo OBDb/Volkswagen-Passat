@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_MAF_THROUGH_THROTTLE: 125.8
   response: 7E8056211AC04EA
+- expected_values:
+    PASSAT_MAF_THROUGH_THROTTLE: 6408
+  response: 7E8056211ACFA50

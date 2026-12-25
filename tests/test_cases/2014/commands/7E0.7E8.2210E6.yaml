@@ -2,4 +2,7 @@ command_id: 7E0.7E8.2210E6
 test_cases:
 - expected_values:
     PASSAT_KNOCK_RETARD_2: 6
+  response: 7E8056210E6084C
+- expected_values:
+    PASSAT_KNOCK_RETARD_2: 6
   response: 7E8056210E60853

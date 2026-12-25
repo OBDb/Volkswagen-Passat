@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2211D7
 test_cases:
 - expected_values:
+    PASSAT_HIGH_FUEL_P_CMD: 3.956
+  response: 7E8056211D71EE8
+- expected_values:
     PASSAT_HIGH_FUEL_P_CMD: 10.752
   response: 7E8056211D75400

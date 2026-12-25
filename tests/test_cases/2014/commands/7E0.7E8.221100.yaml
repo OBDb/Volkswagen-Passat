@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221100
 test_cases:
 - expected_values:
+    PASSAT_PQ35_INJ_DEV_CYL_3: 0.07
+  response: '7E8056211000007'
+- expected_values:
     PASSAT_PQ35_INJ_DEV_CYL_3: 0.2
   response: '7E8056211000014'

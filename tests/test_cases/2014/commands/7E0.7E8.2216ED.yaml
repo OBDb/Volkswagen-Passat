@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2216ED
 test_cases:
 - expected_values:
+    PASSAT_CHG_P_REGULATOR_HI: 1.4
+  response: 7E8056216ED0007
+- expected_values:
     PASSAT_CHG_P_REGULATOR_HI: 6.4
   response: 7E8056216ED0020

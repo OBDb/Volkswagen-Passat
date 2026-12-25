@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_MQB_DPF_EXH_VOL: 31.3
   response: 7E8056211E60139
+- expected_values:
+    PASSAT_MQB_DPF_EXH_VOL: 40.3
+  response: 7E8056211E60193

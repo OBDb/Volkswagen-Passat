@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_PRE_INJ_1_START: 2.32
   response: 7E8056214C70074
+- expected_values:
+    PASSAT_PQ35_PRE_INJ_1_START: 2.54
+  response: 7E8056214C7007F

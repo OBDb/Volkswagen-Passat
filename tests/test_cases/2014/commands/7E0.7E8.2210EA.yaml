@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2210EA
 test_cases:
 - expected_values:
+    PASSAT_OPEN_CAM_SHFT_ANG: -67
+  response: 7E8056210EAFD62
+- expected_values:
     PASSAT_OPEN_CAM_SHFT_ANG: -65.3
   response: 7E8056210EAFD73

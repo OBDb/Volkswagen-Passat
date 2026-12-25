@@ -2,4 +2,7 @@ command_id: 7E0.7E8.221065
 test_cases:
 - expected_values:
     PASSAT_CYL_HEAD_T: null
+  response: 7E80562106525B4
+- expected_values:
+    PASSAT_CYL_HEAD_T: null
   response: 7E8056210652D0E

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_DPF_IN_T: 109
   response: 7E8056211B20EED
+- expected_values:
+    PASSAT_PQ35_DPF_IN_T: 122.3
+  response: 7E8056211B20F72

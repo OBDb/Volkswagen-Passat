@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22121E
 test_cases:
 - expected_values:
+    PASSAT_SPEC_VALUE_RAIL_P: 275000
+  response: 7E80562121E0ABE
+- expected_values:
     PASSAT_SPEC_VALUE_RAIL_P: 276700
   response: 7E80562121E0ACF

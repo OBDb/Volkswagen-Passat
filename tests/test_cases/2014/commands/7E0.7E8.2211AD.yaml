@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_MAF_CMD: 478.9
   response: 7E8056211AD12B5
+- expected_values:
+    PASSAT_MAF_CMD: 1735
+  response: 7E8056211AD43C6

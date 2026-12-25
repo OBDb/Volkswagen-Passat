@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PASSAT_PQ35_FUEL_P_REG: 17.63
   response: 7E8056211BF06E3
+- expected_values:
+    PASSAT_PQ35_FUEL_P_REG: 17.75
+  response: 7E8056211BF06EF
