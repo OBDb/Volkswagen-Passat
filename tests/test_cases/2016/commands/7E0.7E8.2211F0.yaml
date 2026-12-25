@@ -4,11 +4,11 @@ test_cases:
     PASSAT_BOOST_P_ACT: 5.23438
   response: 7E8056211F0029E
 - expected_values:
-    PASSAT_BOOST_P_ACT: 38.00781
-  response: 7E8056211F01301
+    PASSAT_BOOST_P_ACT: 37.99219
+  response: 7E8056211F012FF
 - expected_values:
-    PASSAT_BOOST_P_ACT: 43.99219
-  response: 7E8056211F015FF
+    PASSAT_BOOST_P_ACT: 52
+  response: 7E8056211F01A00
 - expected_values:
     PASSAT_BOOST_P_ACT: 60.46094
   response: 7E8056211F01E3B
