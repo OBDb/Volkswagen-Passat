@@ -4,5 +4,5 @@ test_cases:
     PASSAT_ACCEL_PEDAL_POS_1: 14.90196
   response: 7E80462F44926
 - expected_values:
-    PASSAT_ACCEL_PEDAL_POS_1: 87.05882
-  response: 7E80462F449DE
+    PASSAT_ACCEL_PEDAL_POS_1: 87.45098
+  response: 7E80462F449DF
