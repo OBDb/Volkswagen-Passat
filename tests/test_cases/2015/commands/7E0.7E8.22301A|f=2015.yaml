@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2015 TDI SE 2.0 diesel.
+command_id: 7E0.7E8.22301A|f=2015
+test_cases:
+- expected_values:
+    PASSAT_SG_FAN: 0.0
+  response: '7E80562301A0000'
+- expected_values:
+    PASSAT_SG_FAN: 51.78
+  response: '7E80562301A143A'

@@ -476,6 +476,10 @@
   "signals": [
     {"id": "PASSAT_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 16, "max": 600, "min": -460, "mul": 9, "div": 50, "add": -460, "nullmax": 600, "unit": "fahrenheit" }, "name": "Cylinder head temperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1068"}, "freq": 30, "filter": { "years": [2015] },
+  "signals": [
+    {"id": "PASSAT_SG_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine controller gear code", "description": "Experimental for the 2015 TDI SE 2.0 diesel."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1069"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2016], "from": 2020 },
   "signals": [
     {"id": "PASSAT_PQ35_ENG_START_QTY", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Engine start quantity"}
@@ -1839,6 +1843,26 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2AE2"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "PASSAT_MQB_EXHAUST_GAS_RECIRCULATION_2_FILTER_P_LOSS_SIMULATED", "path": "Engine.EGR", "fmt": { "len": 16, "max": 2776.7, "min": -3776.8, "div": 10, "add": -500, "sign": true, "unit": "unknown" }, "name": "Exhaust gas recirculation 2: filter press loss, simulated"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "301A"}, "freq": 30, "filter": { "years": [2015] },
+  "signals": [
+    {"id": "PASSAT_SG_FAN", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Cooling fan duty cycle", "description": "Experimental for the 2015 TDI SE 2.0 diesel."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3056"}, "freq": 30, "filter": { "years": [2015] },
+  "signals": [
+    {"id": "PASSAT_SG_REGEN_FUEL", "path": "Fuel", "fmt": { "len": 16, "max": 169.8817405808, "mul": 1321, "div": 509600, "unit": "gallons" }, "name": "Fuel used since regeneration", "description": "Experimental for the 2015 TDI SE 2.0 diesel."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30DB"}, "freq": 30, "filter": { "years": [2015] },
+  "signals": [
+    {"id": "PASSAT_SG_EOT", "path": "Engine", "fmt": { "len": 16, "max": 11337.3, "min": -459, "mul": 9, "div": 50, "add": -459, "unit": "fahrenheit" }, "name": "Engine oil temperature", "description": "Experimental for the 2015 TDI SE 2.0 diesel."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30E4"}, "freq": 30, "filter": { "years": [2015] },
+  "signals": [
+    {"id": "PASSAT_SG_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 94978.2608695652, "mul": 100, "div": 69, "unit": "psi" }, "name": "Fuel rail pressure", "description": "Experimental for the 2015 TDI SE 2.0 diesel."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3257"}, "freq": 30, "filter": { "years": [2015] },
+  "signals": [
+    {"id": "PASSAT_SG_DEF_INJ", "path": "Emissions", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "DEF injector duty cycle", "description": "Experimental for the 2015 TDI SE 2.0 diesel."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "395E"}, "freq": 0.25, "dbgfilter": { "to": 2014, "from": 2018 },
   "signals": [
