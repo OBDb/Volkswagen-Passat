@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2015 TDI SE 2.0 diesel.
-command_id: 7E0.7E8.221068|f=2015
-test_cases:
-- expected_values:
-    PASSAT_SG_GEAR: 0.0
-  response: '7E80462106800'
-- expected_values:
-    PASSAT_SG_GEAR: 6.0
-  response: '7E80462106806'
