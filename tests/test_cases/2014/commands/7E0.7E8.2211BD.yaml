@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PASSAT_EOT_ECM: null
   response: 7E8056211BD18E9
+- expected_values:
+    PASSAT_EOT_ECM: null
+  response: 7E8056211BD1BB9
