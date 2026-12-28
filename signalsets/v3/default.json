@@ -472,7 +472,7 @@
   "signals": [
     {"id": "PASSAT_ENG_OUTLET_ECT_CALC", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine outlet coolant temperature calculated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1065"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1065"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2020 },
   "signals": [
     {"id": "PASSAT_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 16, "max": 600, "min": -460, "mul": 9, "div": 50, "add": -460, "nullmax": 600, "unit": "fahrenheit" }, "name": "Cylinder head temperature"}
   ]},

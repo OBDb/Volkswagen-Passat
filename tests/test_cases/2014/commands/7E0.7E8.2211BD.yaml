@@ -2,4 +2,7 @@ command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
     PASSAT_EOT_ECM: null
+  response: 7E8056211BD12E7
+- expected_values:
+    PASSAT_EOT_ECM: null
   response: 7E8056211BD18E9
