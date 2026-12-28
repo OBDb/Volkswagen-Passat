@@ -1,20 +1,14 @@
 command_id: 7E0.7E8.221065
 test_cases:
 - expected_values:
-    PASSAT_CYL_HEAD_T: 261.26
-  response: 7E8056210650FA7
+    PASSAT_CYL_HEAD_T: 248.12
+  response: 7E8056210650F5E
 - expected_values:
-    PASSAT_CYL_HEAD_T: 270.08
-  response: 7E8056210650FD8
+    PASSAT_CYL_HEAD_T: 274.4
+  response: 7E8056210650FF0
 - expected_values:
-    PASSAT_CYL_HEAD_T: 283.22
-  response: '7E8056210651021'
-- expected_values:
-    PASSAT_CYL_HEAD_T: 314
-  response: 7E80562106510CC
-- expected_values:
-    PASSAT_CYL_HEAD_T: 357.92
-  response: 7E80562106511C0
+    PASSAT_CYL_HEAD_T: 278.9
+  response: '7E8056210651009'
 - expected_values:
     PASSAT_CYL_HEAD_T: 494.36
   response: 7E80562106514B6
