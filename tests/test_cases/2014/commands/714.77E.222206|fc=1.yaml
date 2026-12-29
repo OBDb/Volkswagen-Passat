@@ -1,5 +1,20 @@
 command_id: 714.77E.222206|fc=1
 test_cases:
 - expected_values:
+    PASSAT_PQ35_FUEL_LVL: 11
+  response: 77E046222060B
+- expected_values:
+    PASSAT_PQ35_FUEL_LVL: 13
+  response: 77E046222060D
+- expected_values:
+    PASSAT_PQ35_FUEL_LVL: 14
+  response: 77E046222060E
+- expected_values:
+    PASSAT_PQ35_FUEL_LVL: 15
+  response: 77E046222060F
+- expected_values:
+    PASSAT_PQ35_FUEL_LVL: 16
+  response: '77E0462220610'
+- expected_values:
     PASSAT_PQ35_FUEL_LVL: 18
   response: '77E0462220612'
