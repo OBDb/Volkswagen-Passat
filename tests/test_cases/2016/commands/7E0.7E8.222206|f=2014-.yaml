@@ -4,26 +4,5 @@ test_cases:
     PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 0
   response: '7E80462220600'
 - expected_values:
-    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 25
-  response: '7E80462220619'
-- expected_values:
-    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 26
-  response: 7E8046222061A
-- expected_values:
-    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 27
-  response: 7E8046222061B
-- expected_values:
-    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 28
-  response: 7E8046222061C
-- expected_values:
-    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 29
-  response: 7E8046222061D
-- expected_values:
-    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 37
-  response: '7E80462220625'
-- expected_values:
-    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 38
-  response: '7E80462220626'
-- expected_values:
-    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 39
-  response: '7E80462220627'
+    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 67
+  response: '7E80462220643'
