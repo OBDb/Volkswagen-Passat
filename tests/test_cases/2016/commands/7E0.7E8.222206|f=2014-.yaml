@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.222206|f=2014-
 test_cases:
 - expected_values:
+    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 0
+  response: '7E80462220600'
+- expected_values:
+    PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 28
+  response: 7E8046222061C
+- expected_values:
     PASSAT_PQ35_FUEL_LEVEL_7E0_2206: 37
   response: '7E80462220625'
 - expected_values:
