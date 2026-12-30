@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PASSAT_DASH_AVG_FUEL_CONS: 6.5
   response: '77E056222990041'
+- expected_values:
+    PASSAT_DASH_AVG_FUEL_CONS: 6.6
+  response: '77E056222990042'
+- expected_values:
+    PASSAT_DASH_AVG_FUEL_CONS: 6.7
+  response: '77E056222990043'

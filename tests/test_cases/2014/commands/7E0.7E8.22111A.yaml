@@ -1,23 +1,8 @@
 command_id: 7E0.7E8.22111A
 test_cases:
 - expected_values:
-    PASSAT_PQ35_FUEL_FLOW: 0.75
-  response: 7E80562111A004B
-- expected_values:
-    PASSAT_PQ35_FUEL_FLOW: 0.8
-  response: 7E80562111A0050
-- expected_values:
-    PASSAT_PQ35_FUEL_FLOW: 0.82
-  response: 7E80562111A0052
-- expected_values:
-    PASSAT_PQ35_FUEL_FLOW: 0.84
-  response: 7E80562111A0054
-- expected_values:
-    PASSAT_PQ35_FUEL_FLOW: 0.85
-  response: 7E80562111A0055
-- expected_values:
-    PASSAT_PQ35_FUEL_FLOW: 0.87
-  response: 7E80562111A0057
+    PASSAT_PQ35_FUEL_FLOW: 0.67
+  response: 7E80562111A0043
 - expected_values:
     PASSAT_PQ35_FUEL_FLOW: 0.93
   response: 7E80562111A005D

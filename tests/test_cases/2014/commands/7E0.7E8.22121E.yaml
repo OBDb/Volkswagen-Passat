@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PASSAT_SPEC_VALUE_RAIL_P: 276700
   response: 7E80562121E0ACF
+- expected_values:
+    PASSAT_SPEC_VALUE_RAIL_P: 288800
+  response: 7E80562121E0B48
