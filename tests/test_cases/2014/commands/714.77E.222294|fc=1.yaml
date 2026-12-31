@@ -1,8 +1,8 @@
 command_id: 714.77E.222294|fc=1
 test_cases:
 - expected_values:
-    PASSAT_DTE: 148
-  response: '77E056222940094'
+    PASSAT_DTE: 121
+  response: '77E056222940079'
 - expected_values:
     PASSAT_DTE: 228
   response: 77E0562229400E4
